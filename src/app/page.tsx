@@ -13,8 +13,11 @@ export default async function Page() {
       <h1 className="text-4xl font-bold mb-6 tracking-tight">
         Is Strait of Hormuz Open?
       </h1>
-
+      <section className="relative z-10 w-full">
       <LiveData initialData={data} />
+      </section>
+
+      
     </main>
   );
 }
