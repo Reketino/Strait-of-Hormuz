@@ -17,6 +17,12 @@ export default async function Page() {
       <LiveData initialData={data} />
       </section>
 
+      <section 
+      aria-labelledby="story-heading"
+      className="relative z-10 mt-20 w-full max-w-4xl border-t border-white/10 pt-12 text-center"
+      >
+        
+      </section>
       
     </main>
   );
