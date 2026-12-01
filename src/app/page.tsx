@@ -24,6 +24,15 @@ export default async function Page() {
         <p className="mb-4 text-sm uppercase tracking-[0.3em] text-red-400">
           Understand the bigger picture
         </p>
+
+        <h2
+        id="story-heading"
+        className="text-3xl font-bold tracking-tight md:text-5xl"
+        >
+          What happens when
+          <br />
+          
+        </h2>
       </section>
       
     </main>
