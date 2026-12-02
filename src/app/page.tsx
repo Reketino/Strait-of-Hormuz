@@ -31,7 +31,7 @@ export default async function Page() {
         >
           What happens when
           <br />
-          
+          <span className="text-gray-400">the world's oil artery stops?</span>
         </h2>
       </section>
       
