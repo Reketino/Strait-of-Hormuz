@@ -33,6 +33,12 @@ export default async function Page() {
           <br />
           <span className="text-gray-400">the world's oil artery stops?</span>
         </h2>
+
+        <p className="mx-auto mt-6 max-w-2xl leading-relaxed text-gray-400">
+            Explore the geography, history, military significance and global
+            consequences of the Strait of Hormuz — and understand why this
+            narrow passage matters to the entire world.
+        </p>
       </section>
       
     </main>
