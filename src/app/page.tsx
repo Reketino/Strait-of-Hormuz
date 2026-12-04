@@ -40,7 +40,6 @@ export default async function Page() {
             narrow passage matters to the entire world.
         </p>
       </section>
-      
     </main>
   );
 }
