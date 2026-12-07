@@ -25,8 +25,8 @@ export default async function Page() {
         </p>
 
         <h2
-        id="story-heading"
-        className="text-3xl font-bold tracking-tight md:text-5xl"
+          id="story-heading"
+          className="text-3xl font-bold tracking-tight md:text-5xl"
         >
           What happens when
           <br />
