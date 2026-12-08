@@ -17,8 +17,8 @@ export default async function Page() {
       </section>
 
       <section 
-      aria-labelledby="story-heading"
-      className="relative z-10 mt-20 w-full max-w-4xl border-t border-white/10 pt-12 text-center"
+          aria-labelledby="story-heading"
+          className="relative z-10 mt-20 w-full max-w-4xl border-t border-white/10 pt-12 text-center"
       >
         <p className="mb-4 text-sm uppercase tracking-[0.3em] text-red-400">
           Understand the bigger picture
