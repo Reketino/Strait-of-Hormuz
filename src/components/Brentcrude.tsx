@@ -9,6 +9,7 @@ type Props = {
 
 export default function Oil({ price, change }: Props) {
   const isUp = change > 0;
+  const isDown = change < 0;
   const [flash, setFlash] = useState<"up" | "down" | null>(null);
 
   useEffect(() => {
@@ -31,7 +32,7 @@ export default function Oil({ price, change }: Props) {
     return () => clearTimeout(timeout);
   }, [change]);
 
-  const isDown = change < 0;
+  
   const isBigMove = Math.abs(change) > 2;
   const formattedChange = `${change >= 0 ? "+" : ""}${change.toFixed(2)}`;
 
