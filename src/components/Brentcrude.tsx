@@ -13,6 +13,8 @@ export default function Oil({ price, change }: Props) {
   const isBigMove = Math.abs(change) > 2;
 
    const formattedChange = `${change >= 0 ? "+" : ""}${change.toFixed(2)}`;
+
+   const priceAnimation = isUp
   
   const [flash, setFlash] = useState<"up" | "down" | null>(null);
 
