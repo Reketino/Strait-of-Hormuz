@@ -15,6 +15,10 @@ export default function Oil({ price, change }: Props) {
    const formattedChange = `${change >= 0 ? "+" : ""}${change.toFixed(2)}`;
 
    const priceAnimation = isUp
+   ? "animate-[flash-green_0.8s_ease]"
+   : isDown
+   ? "animate-[flash-red_0.8s_ease]"
+   : "";
   
   const [flash, setFlash] = useState<"up" | "down" | null>(null);
 
