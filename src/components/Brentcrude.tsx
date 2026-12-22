@@ -29,7 +29,7 @@ export default function Oil({ price, change }: Props) {
       <p
         className={`text-3xl font-bold transition-all duration-300 
           ${isBigMove ? "text-yellow-300" : ""} 
-          
+          ${priceAnimation}
           `}
       >
         {'$' + price.toFixed(2)}
