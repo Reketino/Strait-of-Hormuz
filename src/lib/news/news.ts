@@ -1,6 +1,10 @@
 import { isAllowedSource, isBlocked } from "./filter";
 import { EventItem } from "@/types/status";
 
+type NewsApiArticle = {
+  title: string;
+}
+
 export async function fetchNews(): Promise<EventItem[]> {
   const today = new Date();
   const from = new Date(today.getTime() - 1000 * 60 * 60 * 48).toISOString();
