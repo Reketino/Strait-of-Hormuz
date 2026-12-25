@@ -4,6 +4,7 @@ import { EventItem } from "@/types/status";
 type NewsApiArticle = {
   title: string;
   url: string;
+  publishedAt: string;
 }
 
 export async function fetchNews(): Promise<EventItem[]> {
