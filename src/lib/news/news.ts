@@ -5,6 +5,9 @@ type NewsApiArticle = {
   title: string;
   url: string;
   publishedAt: string;
+  source: {
+    
+  }
 }
 
 export async function fetchNews(): Promise<EventItem[]> {
