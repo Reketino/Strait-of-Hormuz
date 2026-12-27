@@ -6,7 +6,7 @@ type NewsApiArticle = {
   url: string;
   publishedAt: string;
   source: {
-    
+    name: string;
   }
 }
 
