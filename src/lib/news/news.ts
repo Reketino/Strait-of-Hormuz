@@ -8,7 +8,7 @@ type NewsApiArticle = {
   source: {
     name: string;
   };
-}
+};
 
 export async function fetchNews(): Promise<EventItem[]> {
   const today = new Date();
