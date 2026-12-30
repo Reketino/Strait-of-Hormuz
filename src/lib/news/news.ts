@@ -10,6 +10,10 @@ type NewsApiArticle = {
   };
 };
 
+type NewsApiResponse = {
+  
+}
+
 export async function fetchNews(): Promise<EventItem[]> {
   const today = new Date();
   const from = new Date(today.getTime() - 1000 * 60 * 60 * 48).toISOString();
