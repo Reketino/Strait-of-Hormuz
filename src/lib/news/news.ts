@@ -11,7 +11,7 @@ type NewsApiArticle = {
 };
 
 type NewsApiResponse = {
-  
+  article?: NewsApiArticle[];
 }
 
 export async function fetchNews(): Promise<EventItem[]> {
